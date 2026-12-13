@@ -2,6 +2,8 @@
 
 Describe your product in a paragraph. The engine finds who should buy it, proves why with sources, and books the meeting, with you approving every word.
 
+Main folder (PRD, architecture PDF, notes) is Google Drive `01,Mm-MiniMe/mm_Events_Hackathons/2026-11-24 HackWithBay 4.0`; this repo holds code only.
+
 Built for HackWithBay: an AI GTM engine covering five modules:
 
 1. **Product intake & ICP**: plain-language intake, structured ICP with field-level confidence (0.00–1.00), expansion segments you accept or dismiss.
